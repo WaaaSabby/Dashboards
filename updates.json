@@ -36,9 +36,14 @@
     ]
   },
   "nfl": {
-    "updated": "2026-11-29T11:13:32-05:00",
-    "slate": "Week 12 \u00b7 Sunday slate \u00b7 10 games",
+    "updated": "2026-11-30T11:05:18-05:00",
+    "slate": "Week 12 \u00b7 Monday Night \u00b7 CAR @ TB",
     "archive": [
+      {
+        "date": "2026-11-30",
+        "slate": "Week 12 \u00b7 Monday Night \u00b7 CAR @ TB",
+        "file": "nfl/archive/2026-11-30.html"
+      },
       {
         "date": "2026-11-29",
         "slate": "Week 12 \u00b7 Sunday slate \u00b7 10 games",

@@ -193,9 +193,14 @@
     ]
   },
   "nba": {
-    "updated": "2026-12-06T11:55:13-05:00",
-    "slate": "Sun Dec 6 \u00b7 7 games",
+    "updated": "2026-12-07T09:41:20-05:00",
+    "slate": "Mon Dec 7 \u00b7 4 games",
     "archive": [
+      {
+        "date": "2026-12-07",
+        "slate": "Mon Dec 7 \u00b7 4 games",
+        "file": "nba/archive/2026-12-07.html"
+      },
       {
         "date": "2026-12-06",
         "slate": "Sun Dec 6 \u00b7 7 games",

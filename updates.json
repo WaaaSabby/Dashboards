@@ -56,9 +56,14 @@
     ]
   },
   "nfl": {
-    "updated": "2026-12-07T11:13:22-05:00",
-    "slate": "Week 13 \u00b7 Monday Night \u00b7 DAL @ SEA",
+    "updated": "2026-12-10T12:01:34-05:00",
+    "slate": "Week 14 \u00b7 Thursday Night \u00b7 MIN @ NE",
     "archive": [
+      {
+        "date": "2026-12-10",
+        "slate": "Week 14 \u00b7 Thursday Night \u00b7 MIN @ NE",
+        "file": "nfl/archive/2026-12-10.html"
+      },
       {
         "date": "2026-12-07",
         "slate": "Week 13 \u00b7 Monday Night \u00b7 DAL @ SEA",

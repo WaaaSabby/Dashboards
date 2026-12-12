@@ -218,9 +218,14 @@
     ]
   },
   "nba": {
-    "updated": "2026-12-11T16:38:23-05:00",
-    "slate": "Fri Dec 11 \u00b7 1 game \u00b7 NBA Cup Final",
+    "updated": "2026-12-12T12:33:15-05:00",
+    "slate": "Sat Dec 12 \u00b7 8 games",
     "archive": [
+      {
+        "date": "2026-12-12",
+        "slate": "Sat Dec 12 \u00b7 8 games",
+        "file": "nba/archive/2026-12-12.html"
+      },
       {
         "date": "2026-12-11",
         "slate": "Fri Dec 11 \u00b7 1 game \u00b7 NBA Cup Final",

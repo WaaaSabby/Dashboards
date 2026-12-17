@@ -61,9 +61,14 @@
     ]
   },
   "nfl": {
-    "updated": "2026-12-14T09:55:06-05:00",
-    "slate": "Week 14 \u00b7 Sunday slate \u00b7 13 games",
+    "updated": "2026-12-17T10:22:48-05:00",
+    "slate": "Week 15 \u00b7 Thursday Night \u00b7 SF @ LAC",
     "archive": [
+      {
+        "date": "2026-12-17",
+        "slate": "Week 15 \u00b7 Thursday Night \u00b7 SF @ LAC",
+        "file": "nfl/archive/2026-12-17.html"
+      },
       {
         "date": "2026-12-13",
         "slate": "Week 14 \u00b7 Sunday slate \u00b7 13 games",

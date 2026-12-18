@@ -11,7 +11,7 @@ Usage: python3 tools/publish.py <sport> <dashboard.html> "<slate label>" [YYYY-M
 import json, sys, datetime, pathlib
 from zoneinfo import ZoneInfo
 
-SPORTS = ["mlb", "nhl", "nfl", "cfb", "nba", "wnba", "soccer"]
+SPORTS = ["mlb", "nhl", "nfl", "cfb", "cbb", "nba", "wnba", "soccer"]
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TZ = ZoneInfo("America/Toronto")
 

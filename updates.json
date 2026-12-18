@@ -525,9 +525,14 @@
     ]
   },
   "cbb": {
-    "updated": "2026-11-27T10:55:00-05:00",
-    "slate": "Fri Nov 27 \u00b7 49 games (1 PM+ on tickets) \u00b7 main-line 5s + mix + alt spreads + props",
+    "updated": "2026-12-18T15:45:27-05:00",
+    "slate": "Thu Dec 17 \u00b7 14 games (+ Fri Dec 18 legs)",
     "archive": [
+      {
+        "date": "2026-12-17",
+        "slate": "Thu Dec 17 \u00b7 14 games (+ Fri Dec 18 legs)",
+        "file": "cbb/archive/2026-12-17.html"
+      },
       {
         "date": "2026-11-27",
         "slate": "Fri Nov 27 \u00b7 49 games (1 PM+ on tickets) \u00b7 main-line 5s + mix + alt spreads + props",

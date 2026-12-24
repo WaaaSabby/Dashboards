@@ -76,12 +76,12 @@
     ]
   },
   "nfl": {
-    "updated": "2026-12-24T11:03:52-05:00",
-    "slate": "Thu Dec 24 \u00b7 TNF HOU @ PHI",
+    "updated": "2026-12-24T17:00:49-05:00",
+    "slate": "Thu Dec 24 \u00b7 TNF HOU @ PHI (afternoon update)",
     "archive": [
       {
         "date": "2026-12-24",
-        "slate": "Thu Dec 24 \u00b7 TNF HOU @ PHI",
+        "slate": "Thu Dec 24 \u00b7 TNF HOU @ PHI (afternoon update)",
         "file": "nfl/archive/2026-12-24.html"
       },
       {
@@ -602,6 +602,17 @@
         "date": "2026-11-02",
         "slate": "Mon Nov 2 \u00b7 Opening night \u00b7 5 spread tickets + props",
         "file": "cbb/archive/2026-11-02.html"
+      }
+    ]
+  },
+  "nfl-christmas": {
+    "updated": "2026-12-24T17:00:49-05:00",
+    "slate": "Fri Dec 25 \u00b7 GB @ CHI \u00b7 BUF @ DEN \u00b7 LAR @ SEA",
+    "archive": [
+      {
+        "date": "2026-12-25",
+        "slate": "Fri Dec 25 \u00b7 GB @ CHI \u00b7 BUF @ DEN \u00b7 LAR @ SEA",
+        "file": "nfl-christmas/archive/2026-12-25.html"
       }
     ]
   }

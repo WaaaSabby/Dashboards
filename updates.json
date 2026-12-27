@@ -81,9 +81,14 @@
     ]
   },
   "nfl": {
-    "updated": "2026-12-27T09:55:07-05:00",
-    "slate": "Week 16 \u00b7 Saturday \u00b7 2 games",
+    "updated": "2026-12-27T10:09:36-05:00",
+    "slate": "Week 16 \u00b7 Sunday \u00b7 9 games",
     "archive": [
+      {
+        "date": "2026-12-27",
+        "slate": "Week 16 \u00b7 Sunday \u00b7 9 games",
+        "file": "nfl/archive/2026-12-27.html"
+      },
       {
         "date": "2026-12-26",
         "slate": "Week 16 \u00b7 Saturday \u00b7 2 games",

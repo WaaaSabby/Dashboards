@@ -81,9 +81,14 @@
     ]
   },
   "nfl": {
-    "updated": "2026-12-27T16:20:51-05:00",
-    "slate": "Week 16 \u00b7 Sunday \u00b7 9 games",
+    "updated": "2026-12-28T11:39:44-05:00",
+    "slate": "Week 16 \u00b7 Monday Night \u00b7 NYG @ DET",
     "archive": [
+      {
+        "date": "2026-12-28",
+        "slate": "Week 16 \u00b7 Monday Night \u00b7 NYG @ DET",
+        "file": "nfl/archive/2026-12-28.html"
+      },
       {
         "date": "2026-12-27",
         "slate": "Week 16 \u00b7 Sunday \u00b7 9 games",

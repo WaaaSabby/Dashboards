@@ -5,9 +5,14 @@
     "archive": []
   },
   "nhl": {
-    "updated": "2026-12-27T09:55:07-05:00",
-    "slate": "Sat Dec 26 \u00b7 11 games",
+    "updated": "2026-12-28T13:55:48-05:00",
+    "slate": "Mon Dec 28 \u00b7 6 games (7 PM+)",
     "archive": [
+      {
+        "date": "2026-12-28",
+        "slate": "Mon Dec 28 \u00b7 6 games (7 PM+)",
+        "file": "nhl/archive/2026-12-28.html"
+      },
       {
         "date": "2026-12-26",
         "slate": "Sat Dec 26 \u00b7 11 games",

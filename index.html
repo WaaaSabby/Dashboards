@@ -82,6 +82,7 @@ function render(data){
   var chips="";
   LIST.forEach(function(s){
     var k=s[0],info=(data&&data[k])||{},up=info.updated?new Date(info.updated):null,when,cls;
+    if(info.no_strip) return;
     if(!up){when="Not posted";cls="none"}
     else if(dayKey(up)===today){when="Today "+up.toLocaleTimeString("en-US",{timeZone:TZ,hour:"numeric",minute:"2-digit"});cls="fresh"}
     else{when=up.toLocaleDateString("en-US",{timeZone:TZ,month:"short",day:"numeric"})+" "+up.toLocaleTimeString("en-US",{timeZone:TZ,hour:"numeric",minute:"2-digit"});cls=""}

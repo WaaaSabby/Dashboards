@@ -664,6 +664,7 @@
         "slate": "Fri Dec 25 \u00b7 GB @ CHI \u00b7 BUF @ DEN \u00b7 LAR @ SEA",
         "file": "nfl-christmas/archive/2026-12-25.html"
       }
-    ]
+    ],
+    "no_strip": true
   }
 }

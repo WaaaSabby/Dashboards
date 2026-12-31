@@ -288,9 +288,14 @@
     ]
   },
   "nba": {
-    "updated": "2026-12-30T17:13:13-05:00",
-    "slate": "Wed Dec 30 \u00b7 6 games",
+    "updated": "2026-12-31T10:26:38-05:00",
+    "slate": "Thu Dec 31 \u00b7 9 games",
     "archive": [
+      {
+        "date": "2026-12-31",
+        "slate": "Thu Dec 31 \u00b7 9 games",
+        "file": "nba/archive/2026-12-31.html"
+      },
       {
         "date": "2026-12-30",
         "slate": "Wed Dec 30 \u00b7 6 games",

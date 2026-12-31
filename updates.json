@@ -91,9 +91,14 @@
     ]
   },
   "nfl": {
-    "updated": "2026-12-28T11:39:44-05:00",
-    "slate": "Week 16 \u00b7 Monday Night \u00b7 NYG @ DET",
+    "updated": "2026-12-31T11:19:13-05:00",
+    "slate": "Week 17 \u00b7 Thursday Night \u00b7 BAL @ CIN",
     "archive": [
+      {
+        "date": "2026-12-31",
+        "slate": "Week 17 \u00b7 Thursday Night \u00b7 BAL @ CIN",
+        "file": "nfl/archive/2026-12-31.html"
+      },
       {
         "date": "2026-12-28",
         "slate": "Week 16 \u00b7 Monday Night \u00b7 NYG @ DET",
